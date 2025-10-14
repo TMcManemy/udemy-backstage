@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: TMcManemy
+spec:
+  profile:
+    displayName: TMcManemy
+    email: tim.mcmanemy@mastercard.com
+  memberOf: [development]
